@@ -10,6 +10,3 @@
 
 * _**Live Console Update**_
     * This is emitted every time a new line is added to the server console.
-
-***
-_**Accurate as of release v0.1-alpha**_
