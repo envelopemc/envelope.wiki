@@ -1,5 +1,3 @@
-> _**Accurate as of release v0.1-alpha**_
-
 ## Server Interaction
 * ### {_server_ip_}:{_configured web port_}/command
     * This endpoint is used to interact directly with the server's console.
@@ -12,3 +10,6 @@
 
 * _**Live Console Update**_
     * This is emitted every time a new line is added to the server console.
+
+***
+_**Accurate as of release v0.1-alpha**_
