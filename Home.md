@@ -1,4 +1,6 @@
 # Welcome to Orange Sherbet's Wiki!
+* [Configuration](https://github.com/lennibot/orange-sherbet/wiki/Configurating-the-Application)
+* [Application Endpoints](https://github.com/lennibot/orange-sherbet/wiki/Orange-Sherbet's-API---Endpoints)
 
 ## About
 
