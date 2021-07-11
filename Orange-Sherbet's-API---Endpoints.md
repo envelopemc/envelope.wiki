@@ -4,4 +4,9 @@
 
 
 ## Websocket Endpoints
-* #### These are used by the server to send live information to the Web UI.
+> **These are used by the server to send live information to the Web UI.**
+> _Due to this application using Socket-IO, Websocket endpoints will be emitted._
+> 
+
+* _**Live Console Update**_
+    * This is emitted every time a new line is added to the server console.
