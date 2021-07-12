@@ -1,6 +1,6 @@
 # Welcome to the Envelope Wiki!
 * [Configuration](https://github.com/lennibot/envelope/wiki/Configurating-the-Application)
-* [Application Endpoints](https://github.com/lennibot/envelope/wiki/Envelope's-API---Endpoints)
+* [Application Endpoints](https://github.com/lennibot/envelope/wiki/Envelope's-API-Endpoints)
 
 ## About
 
