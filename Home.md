@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/lennibot/envelope/dev/tools/logo.svg" align="right" height="250" width="250" >
 
 # Welcome to the Envelope Wiki!
-* [Installation & Configuration](https://github.com/lennibot/envelope/wiki/Configurating-the-Application)
+* [Installation & Configuration](https://github.com/lennibot/envelope/wiki/Installing-&-Configurating-the-Application)
 * [Application Endpoints](https://github.com/lennibot/envelope/wiki/Envelope's-API-Endpoints)
 
 ## About
