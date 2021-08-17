@@ -9,4 +9,4 @@ This project is a labor of love for me. After countless hours of trying to find 
 
 ### Always Free, Always Open Source
 
-The main focus of this project is to create an **always free, always open source** Minecraft server wrapper for the countless server owners looking for a simple manager. 
+The main objective of this project is to create an **always free, always open source** Minecraft server wrapper for the countless server owners looking for a simple solution to a common problem. 
