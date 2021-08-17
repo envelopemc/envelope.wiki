@@ -9,4 +9,6 @@ This project is a labor of love for me. After countless hours of trying to find 
 
 ### Always Free, Always Open Source
 
-The main objective of this project is to create an **always free, always open source** Minecraft server wrapper for the countless server owners looking for a simple solution to a common problem. 
+The main objective of this project is to create an **always free, always open source** Minecraft server wrapper for the countless server owners looking for a simple solution to a common problem.
+
+As both an owner and developer of numerous Minecraft servers over the years, I know that one of the most difficult things when it comes to server management is maintaining the server itself. There’s been countless times when the server version or plugin version were 10 behind the latest. I aim to combat that with **Envelope**.
